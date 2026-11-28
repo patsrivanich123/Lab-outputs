@@ -94,3 +94,7 @@ date,asset,bias,entry,invalidation,target,last_at_call,graded_on,outcome,pnl_pct
 2026-11-28,UST 10Y (%),no trade,,,,4.938,,,,Bounced off 4.82; mid-range into NFP; receive only 5.00+
 2026-11-28,DXY (ICE fut),bullish,103.5,102.9,104.6,103.98,,,,"Uptrend, hike priced; raise dip bid to 103.50"
 2026-11-28,Brent CO1,no trade,,,,90.64,,,,OPEC+ Sunday binary; Jan expiry Monday; flat
+2026-11-29,USDJPY,bearish,160.0,160.6,158.75,159.5525,,,,Unchanged: sell 160 MoF wall; BOJ Dec hike priced
+2026-11-29,UST 10Y (%),no trade,,,,4.938,,,,Mid-range 4.82-5.03; OPEC+ oil gap risk; wait NFP
+2026-11-29,DXY (ICE fut),bullish,103.5,102.9,104.6,103.975,,,,"Uptrend, hike priced; 103.50 dip bid still working"
+2026-11-29,Brent CO1,no trade,,,,90.84,,,,OPEC+ today binary; Jan expiry Mon; Feb flat
