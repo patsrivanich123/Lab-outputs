@@ -3,18 +3,17 @@
  "source": "brief.calendar",
  "data": [
   {
-   "name": "US PCE / core PCE (expected 25–30 Nov, unconfirmed)",
+   "name": "US PCE / core PCE (Oct) - BEA - RELEASED: headline 3.8% y/y; core 3.3% y/y (cons 3.2%). Next (Nov) after window",
    "country": "US",
    "kind": "inflation",
    "ict": "2026-11-25 20:30",
    "date": "2026-11-25",
-   "consensus": null,
-   "prior": null,
-   "rate": null,
-   "confirmed": false,
+   "consensus": "core 3.2% y/y",
+   "prior": "core 3.1% y/y (Sep)",
+   "rate": "3.75-4.00%; FOMC 8-9 Dec: 25bp hike ~97% priced (Reuters/FXStreet 26 Nov; Trading Economics 27 Nov \"almost certain\")",
+   "confirmed": true,
    "impact": 1,
-   "required": "us_pce",
-   "placeholder": true
+   "required": "us_pce"
   },
   {
    "name": "Fed blackout in force (FOMC 8-9 Dec)",
@@ -215,18 +214,15 @@
   }
  ],
  "validation": {
-  "missing": [
-   "us_pce"
-  ],
+  "missing": [],
   "matched": [
    "th_cpi 2026-12-07",
    "fomc 2026-12-10",
    "us_cpi 2026-12-10",
-   "us_nfp 2026-12-04"
+   "us_nfp 2026-12-04",
+   "us_pce 2026-11-25"
   ],
-  "inserted": [
-   "US PCE / core PCE (expected 25–30 Nov, unconfirmed)"
-  ],
+  "inserted": [],
   "pinned": [
    "th_cpi → 2026-12-07 10:30"
   ]
