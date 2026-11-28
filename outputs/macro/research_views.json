@@ -138,20 +138,20 @@
   },
   "lab": {
    "USDJPY": {
-    "date": "2026-11-27",
-    "bias": "no trade",
-    "entry": "",
-    "invalidation": "",
-    "target": "",
-    "note": "Mid-range; Tokyo CPI miss; sell only a 160 test"
+    "date": "2026-11-28",
+    "bias": "bearish",
+    "entry": "160.0",
+    "invalidation": "160.6",
+    "target": "158.75",
+    "note": "Fade 160 MoF wall; BOJ Dec hike 71% priced"
    },
    "UST 10Y": {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "bias": "no trade",
     "entry": "",
     "invalidation": "",
     "target": "",
-    "note": "Holiday-thin at 4.82 support; wait for NFP 4 Dec"
+    "note": "Bounced off 4.82; mid-range into NFP; receive only 5.00+"
    },
    "BoT policy rate": null,
    "BoT / USDTHB": null

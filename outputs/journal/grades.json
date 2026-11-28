@@ -2,42 +2,17 @@
  "asof": "2026-11-28",
  "source": "journal.grade",
  "data": {
-  "graded_today": 5,
-  "n_scored": 39,
-  "hit_rate_all": 38.46153846153847,
-  "hit_rate_20": 35.0,
+  "graded_today": 1,
+  "n_scored": 40,
+  "hit_rate_all": 37.5,
+  "hit_rate_20": 30.0,
   "yesterday": [
    {
-    "asset": "UST 10Y (%)",
-    "bias": "no trade",
-    "outcome": "n/a",
-    "pnl_pct": ""
-   },
-   {
-    "asset": "USDJPY",
-    "bias": "no trade",
-    "outcome": "n/a",
-    "pnl_pct": ""
-   },
-   {
-    "asset": "UST 10Y (%)",
-    "bias": "no trade",
-    "outcome": "n/a",
-    "pnl_pct": ""
-   },
-   {
-    "asset": "DXY (ICE fut)",
-    "bias": "bullish",
-    "outcome": "win",
-    "pnl_pct": "0.236"
-   },
-   {
     "asset": "Brent CO1",
-    "bias": "no trade",
-    "outcome": "n/a",
-    "pnl_pct": ""
+    "bias": "bearish",
+    "outcome": "loss",
+    "pnl_pct": "-0.221"
    }
-  ],
-  "note": "Brent 26-Nov bearish left ungraded: IBKR Feb bar for Thu 26 Nov is a Thanksgiving no-settle repeat (90.64); grade on first real new bar."
+  ]
  }
 }
