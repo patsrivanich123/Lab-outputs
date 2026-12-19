@@ -1,6 +1,6 @@
 {
- "asof_utc": "2026-12-19T16:23+00:00",
- "asof_ict": "2026-12-19 23:23",
+ "asof_utc": "2026-12-19T16:34+00:00",
+ "asof_ict": "2026-12-19 23:34",
  "source": "Yahoo Finance via yfinance, ~15 min delayed, unofficial. Reference levels are the 06:37 IBKR run.",
  "assets": [
   {
@@ -246,7 +246,7 @@
    ],
    "trend": "down",
    "prev_close": 45702.828125,
-   "last_ts": "2026-12-19T16:15:00+00:00",
+   "last_ts": "2026-12-19T16:30:00+00:00",
    "source": "yahoo:BTC-USD (15m bar)",
    "dp": 0,
    "note": "spot"
