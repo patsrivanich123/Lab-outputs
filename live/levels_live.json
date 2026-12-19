@@ -1,6 +1,6 @@
 {
- "asof_utc": "2026-12-19T17:34+00:00",
- "asof_ict": "2026-12-20 00:34",
+ "asof_utc": "2026-12-19T17:44+00:00",
+ "asof_ict": "2026-12-20 00:44",
  "source": "Yahoo Finance via yfinance, ~15 min delayed, unofficial. Reference levels are the 06:37 IBKR run.",
  "assets": [
   {
